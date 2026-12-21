@@ -15,11 +15,11 @@ const uint8_t ACS712_PIN = A0;
 const uint8_t AS5600_ADDR = 0x36;
 const uint8_t AS5600_RAW_ANGLE_REG = 0x0C;
 
-// ACS712 30A calibration. OUT normally rests near Vcc/2 with zero current.
+// ACS712 5A calibration. OUT normally rests near Vcc/2 with zero current.
 const float ADC_REF_VOLTAGE = 5.0f;
 const float ADC_MAX_COUNTS = 1023.0f;
 const float ACS712_ZERO_VOLTAGE_DEFAULT = 2.5f;
-const float ACS712_SENSITIVITY_V_PER_A = 0.066f; // 66 mV/A for ACS712-30A.
+const float ACS712_SENSITIVITY_V_PER_A = 0.185f; // 185 mV/A for ACS712-5A.
 const bool ACS712_AUTO_ZERO_ON_BOOT = true;
 const uint16_t ACS712_ZERO_SAMPLES = 600;
 const uint8_t ACS712_READ_SAMPLES = 1;
