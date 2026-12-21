@@ -138,7 +138,7 @@ namespace WaveChannelController
         private const double TwoPi = Math.PI * 2.0;
         private const double AdcReferenceVoltage = 5.0;
         private const double AdcMaxCounts = 1023.0;
-        private const double Acs712SensitivityVPerA = 0.066;
+        private const double Acs712SensitivityVPerA = 0.185;
         private const double NominalSupplyVoltageV = 12.0;
         private const double MaxReasonableLinearVelocityMps = 2.0;
         private const double MinVelocityDtSeconds = 0.0005;
