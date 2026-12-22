@@ -1270,7 +1270,7 @@ namespace WaveChannelController
             UpdateForwardMeanVelocity(state, positionCounts, settings);
 
             double adcVoltage = currentAdc * AdcReferenceVoltage / AdcMaxCounts;
-            double currentRawA = (adcVoltage - acs712ZeroVoltage) / Acs712SensitivityVPerA;
+            double currentRawA = (acs712ZeroVoltage - adcVoltage) / Acs712SensitivityVPerA; // Sensor orientation: I = (V0 - VA0) / S; ACS712-5A.
             if (!appCurrentInitialized)
             {
                 appFilteredCurrentA = currentRawA;
